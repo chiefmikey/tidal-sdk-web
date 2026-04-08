@@ -20,7 +20,7 @@
     "eslint-plugin-disable-autofix": "4.3.0",
     "eslint-plugin-jsdoc": "48.2.6",
     "typedoc": "0.25.13",
-    "vitest": "1.6.0"
+    "vitest": "1.6.1"
   },
   "engines": {
     "node": ">=20.11.1",
